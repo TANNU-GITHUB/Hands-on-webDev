@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Container Query Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1rem; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    main { width: min(100%, 1000px); margin: auto; }
+    .dashboard { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .widget-area { container-type: inline-size; padding: 1rem; background: #eaf2ff; border-radius: 12px; }
+    .stats-card { display: block; padding: 1rem; background: white; border-radius: 10px; }
+    .stats-card strong { display: block; font-size: 1.6rem; }
+    @container (min-width: 28rem) {
+      .stats-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; }
+    }
+    @media (min-width: 52rem) { .dashboard { grid-template-columns: 16rem minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Admin dashboard</h1>
+    <div class="dashboard">
+      <aside class="widget-area">
+        <h2>Sidebar widget area</h2>
+        <article class="stats-card"><div><h3>New users</h3><p>This month</p></div><strong>128</strong></article>
+      </aside>
+      <section class="widget-area">
+        <h2>Main widget area</h2>
+        <article class="stats-card"><div><h3>Monthly revenue</h3><p>Total payments received this month</p></div><strong>₹84,500</strong></article>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

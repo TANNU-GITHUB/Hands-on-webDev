@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media Query Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1rem; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    .hero { display: grid; grid-template-columns: 1fr; gap: 1rem; align-items: center; max-width: 1000px; margin: auto; padding: 2rem; background: #e6efff; border-radius: 16px; }
+    .visual { min-height: 180px; display: grid; place-items: center; background: #bfdbfe; border-radius: 12px; font-size: 2rem; }
+    .card { padding: 1rem; background: white; border: 1px solid #d7dfeb; border-radius: 12px; transition: transform 160ms ease; }
+    @media (min-width: 52rem) { .hero { grid-template-columns: 1.2fr 1fr; } }
+    @media (orientation: landscape) and (max-height: 30rem) { .hero { padding-block: 1rem; } }
+    @media (hover: hover) and (pointer: fine) { .card:hover { transform: translateY(-3px); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <section>
+      <h1>Learn from anywhere</h1>
+      <p>This page responds to screen width, orientation and input capabilities.</p>
+      <article class="card"><h2>Hover or tap</h2><p>On a device with a mouse, hover can gently lift this card. Touch users can still read and use the content without hover.</p></article>
+    </section>
+    <div class="visual" aria-label="Decorative blue display area">Responsive UI</div>
+  </main>
+</body>
+</html>

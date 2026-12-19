@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile First Layout</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    header { padding: 1rem; background: #172033; color: white; }
+    .nav-links { display: flex; flex-direction: column; gap: .5rem; margin-top: .75rem; }
+    .nav-links a { color: white; }
+    .page-layout { display: grid; grid-template-columns: 1fr; gap: 1rem; width: min(100% - 2rem, 1100px); margin: 1rem auto; }
+    aside, main { padding: 1rem; background: white; border-radius: 12px; }
+    @media (min-width: 48rem) {
+      .nav-links { flex-direction: row; }
+      .page-layout { grid-template-columns: 16rem minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>StudySpace</strong>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#help">Help</a>
+    </nav>
+  </header>
+  <div class="page-layout">
+    <aside><h2>Sidebar</h2><p>Quick links and course categories.</p></aside>
+    <main id="dashboard">
+      <h1>My learning dashboard</h1>
+      <p>This page starts with a single-column layout. Resize the browser to see the sidebar layout appear when more space is available.</p>
+      <section id="courses"><h2>My courses</h2><p>HTML, CSS and Responsive Design</p></section>
+      <section id="help"><h2>Help</h2><p>Contact the learning support team.</p></section>
+    </main>
+  </div>
+</body>
+</html>
