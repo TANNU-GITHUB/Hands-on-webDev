@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tannu | Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #172033; background: #f5f7fb; }
+    header, footer { background: #172033; color: white; padding: 1rem; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+    .logo { color: white; font-weight: 700; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    nav a { color: white; text-decoration: none; }
+    main { width: min(100% - 2rem, 900px); margin: 2rem auto; }
+    section, article, aside { background: white; margin-block: 1rem; padding: 1.25rem; border-radius: 12px; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .projects article { margin: 0; border: 1px solid #dbe2ea; }
+    footer { text-align: center; }
+    a:focus-visible { outline: 3px solid #fbbf24; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <a class="logo" href="#top">Tannu Dev</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+  <main id="top">
+    <section id="about" aria-labelledby="about-title">
+      <h1 id="about-title">Hello, I am Tannu</h1>
+      <p>I am learning to build useful, accessible and responsive websites.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Featured projects</h2>
+      <div class="projects">
+        <article>
+          <h3>AI Resume Analyzer</h3>
+          <p>A practice interface that displays resume feedback.</p>
+        </article>
+        <article>
+          <h3>Bus Booking Page</h3>
+          <p>A simple page for viewing routes and booking details.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside aria-label="Availability">
+      <p><strong>Currently:</strong> Practising Web development.</p>
+    </aside>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Email: <a href="mailto:tannu@example.com">tannu@example.com</a></p>
+    </section>
+  </main>
+
+  <footer><p>Copyright 2026 tannu</p></footer>
+</body>
+</html>

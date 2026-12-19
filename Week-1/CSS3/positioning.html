@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Positioning Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    header { position: sticky; top: 0; z-index: 10; padding: 1rem; background: #172033; color: white; }
+    main { width: min(100% - 2rem, 900px); margin: 2rem auto; }
+    .product-card { position: relative; max-width: 420px; padding: 2rem; margin-block: 2rem; background: white; border: 1px solid #d7dfeb; border-radius: 14px; }
+    .sale-badge { position: absolute; top: 1rem; right: 1rem; z-index: 1; padding: .35rem .65rem; color: white; background: #c2410c; border-radius: 6px; font-weight: 700; }
+    .chat-help { position: fixed; right: 1rem; bottom: 1rem; border: 0; border-radius: 999px; padding: .8rem 1rem; background: #155eef; color: white; box-shadow: 0 4px 14px #17203333; }
+    .spacer { min-height: 850px; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header><strong>ShopEase — Sticky header</strong></header>
+  <main>
+    <h1>Product positioning demo</h1>
+    <article class="product-card">
+      <span class="sale-badge">20% OFF</span>
+      <h2>Wireless Headphones</h2>
+      <p>The card is positioned relative so the badge can be placed inside it.</p>
+      <p><strong>Price: ₹1,999</strong></p>
+    </article>
+    <div class="spacer">
+      <h2>Scroll this page</h2>
+      <p>The header should stick to the top. The help button should remain near the bottom-right of the screen.</p>
+    </div>
+  </main>
+  <button class="chat-help" type="button">Need help?</button>
+</body>
+</html>

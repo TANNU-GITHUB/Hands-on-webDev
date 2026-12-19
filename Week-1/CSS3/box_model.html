@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Box Model Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1rem; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    main { max-width: 980px; margin: auto; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .card { width: 100%; padding: 1.25rem; border: 4px solid #155eef; margin: 0; background: white; border-radius: 12px; }
+    .card p { margin-bottom: 0; }
+    .content-box { box-sizing: content-box; }
+    .explanation { padding: 1rem; background: #eaf2ff; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>The CSS box model</h1>
+    <p>Every element is treated like a rectangular box.</p>
+    <div class="cards">
+      <article class="card">
+        <h2>Card A</h2>
+        <p>This card uses border-box sizing. It includes padding and border.</p>
+      </article>
+      <article class="card content-box">
+        <h2>Card B</h2>
+        <p>This card overrides the reset and uses content-box sizing. Its padding and border are added outside its content width.</p>
+      </article>
+      <article class="card">
+        <h2>Card C</h2>
+        <p>Padding creates space inside the border. Margin creates space outside the border.</p>
+      </article>
+    </div>
+    
+  </main>
+</body>
+</html>

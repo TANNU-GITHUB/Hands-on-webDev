@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluid Units Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { font-size: 100%; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.65; color: #172033; background: #f4f7fb; }
+    .page { width: min(100% - 2rem, 72rem); margin-inline: auto; padding-block: clamp(1.5rem, 5vw, 4rem); }
+    .hero { min-height: 45vh; display: grid; align-content: center; padding: clamp(1rem, 4vw, 3rem); background: #e6efff; border-radius: 18px; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.1; }
+    .content { max-width: 65ch; }
+    .card { margin-top: 1.5rem; padding: clamp(1rem, 2vw, 2rem); background: white; border: 1px solid #d7dfeb; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p>Fluid typography and spacing</p>
+      <h1>Build layouts that grow naturally</h1>
+    </section>
+    <section class="content card">
+      <h2>Why flexible units matter</h2>
+      <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quas alias totam corrupti qui dolorum sequi aut illum perferendis quam! Excepturi repellat deleniti nemo, autem fugiat aspernatur accusamus sint inventore</p>
+      <p>Resize the browser window. The heading and page spacing should change smoothly.</p>
+    </section>
+  </main>
+</body>
+</html>

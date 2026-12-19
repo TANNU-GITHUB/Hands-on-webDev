@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Project Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1rem; font-family: Arial, sans-serif; color: #172033; background: #f4f7fb; }
+    main { max-width: 720px; margin: auto; }
+    .project-card { background: white; padding: 1.25rem; border: 1px solid #d6deea; border-radius: 14px; }
+    .project-illustration { display: block; width: 100%; max-height: 210px; object-fit: contain; background: #eaf2ff; border-radius: 10px; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+    a, button { display: inline-block; padding: .7rem 1rem; border-radius: 8px; font: inherit; }
+    button { border: 0; background: #155eef; color: white; cursor: pointer; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Featured project</h1>
+    <article class="project-card" aria-labelledby="project-title">
+      <img
+        class="project-illustration"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='360' viewBox='0 0 800 360'%3E%3Crect width='800' height='360' rx='24' fill='%23dbeafe'/%3E%3Crect x='250' y='55' width='300' height='250' rx='18' fill='%231d4ed8'/%3E%3Crect x='280' y='90' width='240' height='150' rx='8' fill='white'/%3E%3Cpath d='M310 205 L365 150 L405 185 L470 125' stroke='%231d4ed8' stroke-width='12' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"
+        alt="Illustration of a laptop showing a rising chart on its screen">
+      <h2 id="project-title">AI Resume Analyzer</h2>
+      <p>This practice project displays feedback about resume sections and skills.</p>
+      <div class="actions">
+        <a href="#project-details">Read the project details</a>
+        <button type="button" onclick="document.getElementById('status').textContent='Project saved to your practice list.'">Save project</button>
+      </div>
+      <p id="status" aria-live="polite">No action taken yet.</p>
+    </article>
+    <section id="project-details">
+      <h2>Project details</h2>
+      <p>The link above moves to this section. The save button updates the status message.</p>
+    </section>
+  </main>
+</body>
+</html>
