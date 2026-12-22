@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<style>
+  :root { --brand: #4f46e5; --gap: 16px; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: system-ui, sans-serif; background: #f3f4f6; color: #111; }
+
+  .page {
+    display: grid;
+    min-height: 100vh;
+    gap: var(--gap);
+    grid-template-areas: "header" "side" "main" "footer";
+    grid-template-rows: auto auto 1fr auto;
+  }
+  @media (min-width: 700px) {
+    .page {
+      grid-template-columns: 200px 1fr;
+      grid-template-areas: "header header" "side main" "footer footer";
+      grid-template-rows: auto 1fr auto;
+    }
+  }
+
+  header {
+    grid-area: header;
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: var(--gap); padding: var(--gap); background: var(--brand); color: white;
+  }
+  nav { display: flex; gap: var(--gap); }
+  aside { grid-area: side; display: flex; flex-direction: column; gap: 8px; padding: var(--gap); }
+  main  { grid-area: main; padding: var(--gap); container-type: inline-size; }
+  footer { grid-area: footer; display: flex; justify-content: center; padding: var(--gap); }
+
+  h1 { font-size: clamp(1.2rem, 3vw, 2rem); }
+  .cards { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+  .card { display: flex; flex-direction: column; gap: 12px; background: white; padding: var(--gap); border-radius: 10px; }
+  .card button { margin-top: auto; align-self: flex-start; padding: 6px 12px; }
+  @container (min-width: 500px) { .wide { grid-column: span 2; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header><h1>My Dashboard</h1><nav><span>Home</span><span>Reports</span><span>Settings</span></nav></header>
+  <aside><strong>Menu</strong><span>Users</span><span>Orders</span><span>Products</span></aside>
+  <main>
+    <section class="cards">
+      <article class="card wide"><h2>Sales</h2><p>₹45,000 this week. This card spans two columns.</p><button>View</button></article>
+      <article class="card"><h2>Users</h2><p>1,200 active</p><button>View</button></article>
+      <article class="card"><h2>Orders</h2><p>85 pending</p><button>View</button></article>
+      <article class="card"><h2>Stock</h2><p>12 items low</p><button>View</button></article>
+    </section>
+  </main>
+  <footer>© 2026 Study Week</footer>
+</div>
+</body>
+</html>

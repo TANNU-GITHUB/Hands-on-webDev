@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 1 | Task Dashboard Layout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top">FocusBoard</a>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="active" href="#overview">Overview</a>
+        <a href="#tasks">My tasks</a>
+        <a href="#stats">Reports</a>
+      </nav>
+      <p class="sidebar-note">Plan clearly. Work calmly.</p>
+    </aside>
+
+    <main class="main-content" id="top">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">MONDAY WORKSPACE</p>
+          <h1>Good morning, Alex</h1>
+        </div>
+        <button class="profile-button" type="button" aria-label="Open profile">A</button>
+      </header>
+
+      <section id="overview" class="intro">
+        <div>
+          <p class="eyebrow">YOUR OVERVIEW</p>
+          <h2>Make today count.</h2>
+          <p class="muted">A simple layout built with Flexbox and CSS Grid.</p>
+        </div>
+        <button class="primary-button" type="button">+ New task</button>
+      </section>
+
+      <section id="stats" class="stats-grid" aria-label="Task statistics">
+        <article class="stat-card"><p>To do</p><strong>08</strong><span>Tasks waiting</span></article>
+        <article class="stat-card"><p>In progress</p><strong>03</strong><span>Being worked on</span></article>
+        <article class="stat-card"><p>Completed</p><strong>12</strong><span>Finished this week</span></article>
+      </section>
+
+      <section id="tasks" class="task-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">YOUR WORK</p><h2>Priority tasks</h2></div>
+          <a href="#tasks">View all</a>
+        </div>
+        <div class="task-grid">
+          <article class="task-card">
+            <span class="tag tag-purple">Design</span>
+            <h3>Prepare dashboard wireframe</h3>
+            <p class="muted">Create the first version of the application layout.</p>
+            <div class="task-footer"><span>Due today</span><span class="avatar">JD</span></div>
+          </article>
+          <article class="task-card">
+            <span class="tag tag-blue">Development</span>
+            <h3>Build responsive navigation</h3>
+            <p class="muted">Use Flexbox to align the navigation items.</p>
+            <div class="task-footer"><span>Due tomorrow</span><span class="avatar">AK</span></div>
+          </article>
+          <article class="task-card">
+            <span class="tag tag-green">Learning</span>
+            <h3>Practice CSS Grid</h3>
+            <p class="muted">Create a responsive grid of dashboard cards.</p>
+            <div class="task-footer"><span>Due Friday</span><span class="avatar">SR</span></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
